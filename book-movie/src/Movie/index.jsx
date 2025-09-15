@@ -9,7 +9,7 @@ export default function Movie() {
       <div className="relative z-10 container mx-auto">
         <div className="relative z-10 min-h-screen">
           <h1 className="font-bold text-shadow-yellow-500 text-shadow-glow text-yellow-400  text-center text-6xl pt-10">
-            Movie Theater{" "}
+            Movie Theater
           </h1>
           <div className=""></div>
           <div className="z-10 relative mt-10 ">
